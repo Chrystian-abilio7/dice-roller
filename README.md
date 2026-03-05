@@ -1,17 +1,21 @@
-# 🎲 Dice Roller
+# 🎲 DevSorteio
 
-Interactive dice simulator built with HTML, CSS and Vanilla JavaScript.
+DevSorteio is a random number generator built with HTML, CSS and Vanilla JavaScript.
 
 ## 🚀 Features
+
+- Custom minimum and maximum values
 - Random number generation using Math.random()
-- Dynamic DOM manipulation
-- Event handling
-- Responsive layout
+- Input validation
+- Dynamic error messages
+- Responsive and modern UI
 
 ## 🛠 Technologies
+
 - HTML5
 - CSS3
 - JavaScript (Vanilla)
 
 ## 📚 Purpose
-This project was created to practice JavaScript fundamentals and DOM manipulation.
+
+This project was developed to practice JavaScript fundamentals, DOM manipulation, validation logic and dynamic UI updates.
